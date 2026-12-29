@@ -1,4 +1,5 @@
 # Coin-counter-sorter
+![model](model_image.png)
 ### What is this?
 This is an "automatic" (thanks to gravity) Canadian coin counter-sorter I made in Onshape. I came up with the design myself, although it is inspired by some existing coin sorters. 
 
