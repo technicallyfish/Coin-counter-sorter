@@ -15,4 +15,7 @@ I'm treasurer of my school's student council, and I've found it's quite tedious 
 - Step files for each part zipped
 - STL files for each part you can view in GitHub
 
+### Note
+I have not printed this yet because I do not currently have access to a 3D printer.
+
 [Onshape document link](https://cad.onshape.com/documents/24cb1e2f1eb1271e45d78d4a/w/e5c654978ba54a985e73156d/e/836311f141cb1f6e4ba2989a)
